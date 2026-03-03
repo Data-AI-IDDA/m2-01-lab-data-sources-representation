@@ -1,0 +1,12 @@
+{"title":"Python Basics","author":"Alice Smith","format":"Paperback","publisher_name":"TechPress","publisher_country":"USA","price":25.0}
+{"title":"Python Basics","author":"Alice Smith","format":"E-book","publisher_name":"TechPress","publisher_country":"USA","price":15.0}
+{"title":"Data Science 101","author":"Bob Jones","format":"Paperback","publisher_name":"DataBooks","publisher_country":"UK","price":30.0}
+{"title":"Data Science 101","author":"Bob Jones","format":"E-book","publisher_name":"DataBooks","publisher_country":"UK","price":20.0}
+{"title":"Machine Learning","author":"Carol White","format":"Paperback","publisher_name":"AI Publishers","publisher_country":"Germany","price":40.0}
+{"title":"Deep Learning","author":"Carol White","format":"E-book","publisher_name":"AI Publishers","publisher_country":"Germany","price":28.0}
+{"title":"Intro to SQL","author":"David Green","format":"Paperback","publisher_name":"CodeHouse","publisher_country":"Canada","price":22.0}
+{"title":"Intro to SQL","author":"David Green","format":"E-book","publisher_name":"CodeHouse","publisher_country":"Canada","price":12.0}
+{"title":"Web Development","author":"Eva Black","format":"Paperback","publisher_name":"WebBooks","publisher_country":"USA","price":35.0}
+{"title":"Web Development","author":"Eva Black","format":"E-book","publisher_name":"WebBooks","publisher_country":"USA","price":25.0}
+{"title":"Data Analysis","author":"Frank Brown","format":"Paperback","publisher_name":"AnalyticsPub","publisher_country":"France","price":32.0}
+{"title":"Data Analysis","author":"Frank Brown","format":"E-book","publisher_name":"AnalyticsPub","publisher_country":"France","price":20.0}
