@@ -1,0 +1,110 @@
+[
+    {
+        "title": "Python Basics",
+        "author": "Alice Smith",
+        "publisher": {
+            "name": "TechPress",
+            "country": "USA"
+        },
+        "editions": [
+            {
+                "format": "Paperback",
+                "price": 25.0
+            },
+            {
+                "format": "E-book",
+                "price": 15.0
+            }
+        ]
+    },
+    {
+        "title": "Data Science 101",
+        "author": "Bob Jones",
+        "publisher": {
+            "name": "DataBooks",
+            "country": "UK"
+        },
+        "editions": [
+            {
+                "format": "Paperback",
+                "price": 30.0
+            },
+            {
+                "format": "E-book",
+                "price": 20.0
+            }
+        ]
+    },
+    {
+        "title": "Machine Learning",
+        "author": "Carol White",
+        "publisher": {
+            "name": "AI Publishers",
+            "country": "Germany"
+        },
+        "editions": [
+            {
+                "format": "Paperback",
+                "price": 40.0
+            },
+            {
+                "format": "E-book",
+                "price": 28.0
+            }
+        ]
+    },
+    {
+        "title": "Intro to SQL",
+        "author": "David Green",
+        "publisher": {
+            "name": "CodeHouse",
+            "country": "Canada"
+        },
+        "editions": [
+            {
+                "format": "Paperback",
+                "price": 22.0
+            },
+            {
+                "format": "E-book",
+                "price": 12.0
+            }
+        ]
+    },
+    {
+        "title": "Web Development",
+        "author": "Eva Black",
+        "publisher": {
+            "name": "WebBooks",
+            "country": "USA"
+        },
+        "editions": [
+            {
+                "format": "Paperback",
+                "price": 35.0
+            },
+            {
+                "format": "E-book",
+                "price": 25.0
+            }
+        ]
+    },
+    {
+        "title": "Data Analysis",
+        "author": "Frank Brown",
+        "publisher": {
+            "name": "AnalyticsPub",
+            "country": "France"
+        },
+        "editions": [
+            {
+                "format": "Paperback",
+                "price": 32.0
+            },
+            {
+                "format": "E-book",
+                "price": 20.0
+            }
+        ]
+    }
+]
